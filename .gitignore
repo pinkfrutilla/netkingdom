@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Env files
+.env
+.env*.local
+
+# Vercel
+.vercel
+
+# Logs & OS
+*.log
+.DS_Store
